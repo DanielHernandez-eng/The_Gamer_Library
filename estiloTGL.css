@@ -1,0 +1,147 @@
+@font-face{
+	font-family: CRRG;
+	src:url("Fonts/chinese rocks rg.ttf");
+}
+@font-face{
+	/*No tiene Ñ*/
+	font-family: "04B_30__";
+	src:url("Fonts/04B_30__.ttf");
+}
+@font-face{
+	font-family: FR;
+	src:url("Fonts/Fipps-Regular.ttf");
+}
+body{
+	font-family: 'Roboto', sans-serif;
+	background: #303F9F;
+	margin: 0;
+	padding: 0;
+	color: white;
+}
+img{
+	width: 20%;
+	height: 20%;
+}
+.caratulas{
+	width: 30%;
+	height: 40%;
+}
+header{
+	padding: 0px 0px;
+	margin-bottom: 0px;
+	width: 100%;
+	text-align: center;
+	background: white;
+	box-shadow: 0 0 20px #333;
+	font-family: "04B_30__";
+	color: #1b5e20;
+}
+footer{
+	font-family: Arial;
+	text-align: center;
+	bottom: 0px;
+	color: white;
+}
+nav{
+	width: auto;
+	margin: 0px auto;
+	background: white;
+	font-family: CRRG;
+	font-size: 20px;
+}
+.barraN>ul{
+	list-style: none;
+}
+
+.menu>li{
+	position: relative;
+	display: inline-block;
+}
+
+.menu>li>a{
+	display: block;
+	padding: 15px 20px;
+	color: black;
+	font-family: CRRG;
+	text-decoration: none;
+}
+.menu li a:hover{
+	color: #1b5e20;
+	transition: all .2s;
+	border-bottom: 2px solid #1b5e20;
+	border-radius: 6px;
+}
+
+.submenu{
+	position: absolute;
+	background: white;
+	width: 120%;
+	visibility: hidden;
+	opacity: 0;
+	transition: opacity 1.5s;
+}
+
+.submenu > li > a{
+	display: block;
+	padding: 15px;
+	color:#303F9F;
+	text-decoration: none;
+}
+
+.menu li:hover .submenu{
+	visibility: visible;
+	opacity: 1;
+	text-align: left;
+}
+.titulos{
+	text-align: center;
+	color: #e65100;
+}
+.texto_pagina{
+	margin: 50px;
+	color: white;
+	font-size: 20px;
+}
+ul{
+	text-align: center;
+	display: inline-block;
+}
+
+li{
+	text-align: left;
+}
+section{
+	display: inline-block;
+	width: 950px;
+}
+aside{
+	margin-top: 50px; 
+	margin-right: 10px;
+	display: inline-block;
+	width: 350px;
+	min-height: 400px;
+	background: #00897B;
+	float: right;
+	border: 4px solid white;
+	border-radius: 4px;
+	box-shadow: 0 0 20px #333;
+}
+input{
+	width: 250px;
+	margin-top: 300px;
+	margin-left: 10px;
+	margin-bottom: 5px;
+}
+#cuadro_sug{
+	background: #4DB6AC;
+}
+#comentario{
+	width: 300px;
+	text-align: center;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	border-bottom: 2px solid gray;
+	border-radius: 6px;
+	box-shadow: 0 0 5px #333;
+
+}
